@@ -8,7 +8,7 @@
 
 ## See it
 
-![Analyzer interface using synthetic test data](docs/assets/app-overview.png)
+![Cryptographic Key Analyzer showing the active binary visualization, bit map, and byte heatmap on synthetic test data](docs/assets/app-overview.png)
 
 ## Why this tool
 

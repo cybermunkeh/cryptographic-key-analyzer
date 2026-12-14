@@ -2,9 +2,9 @@
 
 **Lokale Analyse und Visualisierung kryptografischer Schlüssel, Zertifikate, VPN-Dateien und eingebetteter Secrets.**
 
-![Analyzer mit synthetischen Testdaten](docs/assets/app-overview.png)
+![Cryptographic Key Analyzer mit aktiver Binärvisualisierung, Bitmatrix und Byte-Heatmap auf synthetischen Testdaten](docs/assets/app-overview.png)
 
-> Repository-Eigentümer, Lizenz, URL und Releases sind noch offen. Das Projekt wurde nicht veröffentlicht.
+> Das Projekt ist als MIT-lizenziertes Open-Source-Projekt auf GitHub veröffentlicht. Binär-Releases sind nicht signiert.
 
 ## Funktionen
 
