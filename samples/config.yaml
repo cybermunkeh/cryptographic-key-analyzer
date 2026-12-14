@@ -1,0 +1,59 @@
+otp: otpauth://totp/Synthetic?secret=JBSWY3DPEHPK3PXP
+private_key: '-----BEGIN PRIVATE KEY-----
+
+  MIIEvQIBADANBgkqhkiG9w0BAQEFAASCBKcwggSjAgEAAoIBAQC2R+V9yhY90sRY
+
+  8yxuo7Z9ZSrvHiM3Is7j2SJ/QWtxwV+PIIUay1O7DMkHY8QLeiURMlNmAmv8DhWf
+
+  TC6g7Gh8EdY+GwOdlMVFwhf+tzJTNtYySx6rwzYdMIMxwI2NlIJ6/iCIJLIrovk+
+
+  6CJhss4gD9w2begk0YEvSGTUONzZBxaZ/hZQyxa/1LfPvHuZRGF7es6OnOz6UgVJ
+
+  SWgWWq4W7+K0CGvWMicCyVBS72doPefgQgsJzqIgIHUVrbuYGNbG4kkBDIlyE5Fs
+
+  nXnpF7tNvXT3stIoCCQqUxUNHZ9kQFLtXdHv7CUffTB82VCRuI7lOoguudkL74UQ
+
+  z0OdVCKRAgMBAAECggEACjn6Q8p0QR2PmR0y+mXWT56O+CV+5Klv9aflY+Hy5gnb
+
+  G22/0/kRcnSBHIhWC84LcXWbKNVk0ypD36kbsljzE3dhd4Bm3XbW0r8k/xwOb21b
+
+  muycnNa11PFHYgGfW3CoGaADaZnz8kdpYARwZd5tCq7THC1iPVsQ6ir/x6mFR+px
+
+  7mi0EpFQOZFlRcKQCzsEpj/ksC8QzxOBKOoE4HtLelZX8I67C4tmqDVop9GHG0Vw
+
+  hOX6VtOGLdViMumOhWMFkhqqIXaBnhRT9ITUohwXgcXojxY9g6m6umnbicS9u6IO
+
+  UZ7sIqBccgx4JpV/AiLiT6JOZ1rq8eN/oq3P24DgAQKBgQDjfGuyL376Z/K64Yd+
+
+  m17OTd7OjYRtK2VgrP4uIEQdw1bM2gUmWMBbVxQPdAmUa6Bkxhm91ung0uwEH+i0
+
+  mKoXt6IDIOVBllSlsParfxaLfns0W9/n9K2FkS3wfCf88+bDVdjVbj4RiqNpJSFS
+
+  Qkt04uuMOze90tdOTZ8D2TPCkQKBgQDNIO47m0avh/1ue7Xowhn+b18/U+JwnIG5
+
+  rG4fk9fgpLlip8vrs6kSqwdobaOaOtggE1R5uHZWW6S4Bu+wz0Zd0ZpgzZfSBjZj
+
+  GoSqiPR1e9PDlnI8s1W377JbABIz4MDRpCGJ9v6xiIG9oE1Dm+DOM/X05Q011npz
+
+  EmiYaYpgAQKBgFn4m5+dqVrgQeAn0q8ARD7UDYsj7Xw/7ZiO0vjrSgV7fJkIoYDJ
+
+  GUsG5ag2/JL2/jjdINE0bsu8oBwBgsfqmVtIBYu3NvT5wADIPMcXPJNvMstCiwvy
+
+  ea6Z/NFgSXCCBoK7MUc4ktPdQUQUq1kdXzqbhQ2xXhp1iTIvAPVEsnQBAoGBALYO
+
+  wiJZIBVuhvnmBn+8tkFiK5ETLGhyH5jhdyPDndgdmwP6lTxuymJtNTf0Bz49d9CQ
+
+  F2uo0i63S6yhS18LuBJQk8nS7ypSpTa0NIb+4qja7AotntpM+Ik1zoCBwaYVlkz6
+
+  dWHzu/1pgG0Ct1CIKrAY4fUmzeC4qRk0f2y2T0ABAoGAdlnD2Nv7LSDy7M+/G2oz
+
+  eDnBdKFNtRA6n2trWM3rX/rFInsvCeQ65EpiELK1lnqBAwVYn9kpyyY9N4khsV+p
+
+  QDYx7vaWY/aMJlsWJvf+hGG46HfY6gNz5vJOURdGMkpUDaEqNUzE0dteUvdrEWtt
+
+  0rVdV2H3zhjxy87Mbk8Ysvk=
+
+  -----END PRIVATE KEY-----
+
+  '
+sha256: aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa

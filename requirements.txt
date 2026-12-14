@@ -1,0 +1,13 @@
+PySide6>=6.8,<7
+cryptography>=44
+numpy>=2
+pyqtgraph>=0.13
+scipy>=1.14
+pytest>=8
+pyinstaller>=6
+pyjks>=20
+PGPy>=0.6
+bcrypt>=4
+PyYAML>=6
+argon2-cffi>=23
+asn1crypto>=1.5

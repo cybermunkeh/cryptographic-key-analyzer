@@ -1,0 +1,18 @@
+name: Feature request
+about: Propose a parser or workflow improvement
+labels: enhancement
+body:
+  - type: input
+    id: format
+    attributes:
+      label: Format or workflow
+  - type: textarea
+    id: spec
+    attributes:
+      label: Public specification and synthetic example
+    validations:
+      required: true
+  - type: textarea
+    id: limits
+    attributes:
+      label: Expected unsupported cases and security boundaries

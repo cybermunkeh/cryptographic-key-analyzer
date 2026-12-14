@@ -1,0 +1,1 @@
+otpauth://totp/Synthetic?secret=JBSWY3DPEHPK3PXP

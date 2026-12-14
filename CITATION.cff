@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "Please cite the software and its release version."
+title: "Cryptographic Key Analyzer"
+authors:
+  - family-names: "cybermunkeh"
+abstract: "Local desktop inspection and visualization of cryptographic key containers and embedded secrets."
+version: 0.1.0
+license: "MIT"

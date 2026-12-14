@@ -1,0 +1,13 @@
+name: Good first issue
+about: Small, bounded contribution suitable for a first PR
+labels: good first issue
+body:
+  - type: markdown
+    attributes:
+      value: "Use synthetic material only. Never upload real key files."
+  - type: textarea
+    id: task
+    attributes:
+      label: Bounded task and acceptance criteria
+    validations:
+      required: true
